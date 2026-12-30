@@ -1,8 +1,8 @@
-schtasks /Create /TN "SwitchGateway_Start" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Start.xml" /F
+schtasks /Create /TN "SwitchGateway_Start" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Start.pwsh51.xml" /F
 
-schtasks /Create /TN "SwitchGateway_Stop" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Stop.xml" /F
+schtasks /Create /TN "SwitchGateway_Stop" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Stop.pwsh51.xml" /F
 
-schtasks /Create /TN "SwitchGateway_Monitor" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Monitor.xml" /F
+schtasks /Create /TN "SwitchGateway_Monitor" /XML "C:\Switch_Gateway_Script\tasks\SwitchGateway_Monitor.pwsh51.xml" /F
 
 
 

@@ -41,8 +41,8 @@
 #>
 
 param(
-    [string]$PrimaryGW    = "192.168.0.100",
-    [string]$BackupGW     = "192.168.0.120",
+    [string]$PrimaryGW    = "192.168.0.1",
+    [string]$BackupGW     = "192.168.0.2",
     [string]$ExternalHost = "77.88.8.8",
     [string]$ExternalHost2 = "8.8.8.8",
     [int]$CheckInterval   = 30,

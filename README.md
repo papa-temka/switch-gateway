@@ -65,11 +65,4 @@ IP-настройки не затрагиваются, локальный тра
 ## Версионирование
 
 Версии описаны в [CHANGELOG.md](CHANGELOG.md) по Keep a Changelog.
-Очередные изменения оформляются коммитами и тегами:
 
-```powershell
-git add -A
-git commit -m "Суть изменения"
-git tag -a vX.Y.Z -m "Причина релиза"
-git push origin main --tags
-```
